@@ -1,0 +1,35 @@
+h1{
+    background-color: rgb(86, 241, 195);
+     color: rgb(0, 0, 0);
+     padding-bottom: 25px;
+     text-align: center;
+     padding-top: 25px;
+}
+*{
+    box-sizing: border-box;
+}
+body{
+   font-family: Arial, Helvetica, sans-serif;
+   
+}
+nav{
+    float: left;
+    width: 25%;
+    background-color: #ccc;
+    padding: 40px;
+    height: 100%;
+    margin-right: 10px;
+}
+.justified-text{
+    text-align: justify;
+}
+p{
+    margin-left: 15px;
+    margin-right: 15px;
+}
+h5 {
+    text-align: center;
+    background-color: rgb(176, 167, 235);
+    padding: 10px 0;
+    border-radius: 5px;
+}
